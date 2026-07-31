@@ -1,9 +1,9 @@
 class Badgetizr < Formula
     desc "Badgetizr is a tool to allow custom badges automatically added and updated according the content of your pull request."
     homepage "https://github.com/aiKrice/homebrew-badgetizr"
-    url "https://github.com/aiKrice/homebrew-badgetizr/archive/refs/tags/3.0.3.tar.gz"
+    url "https://github.com/aiKrice/homebrew-badgetizr/archive/refs/tags/3.1.1.tar.gz"
     head "https://github.com/aiKrice/homebrew-badgetizr.git", branch: "master"
-    sha256 "6766cab7503d1aba2bad8f022143411286c785abfcabc3baacbfa6dd6043edd9"
+    sha256 "fb4642523a3f1e863b102fc2f06e19eed1489d0c8c4ea94d4fe98c29c5239302"
     license "MIT"
 
     depends_on "yq"
